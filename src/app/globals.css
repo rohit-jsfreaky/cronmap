@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/* Cronmap: calm terminal. White, near-black ink, violet heat, amber for warnings. */
+:root {
+  --paper: #ffffff;
+  --wash: #f5f5f8;
+  --ink: #111827;
+  --ink-2: #374151;
+  --muted: #5b6170;
+  --line: #e3e5ea;
+  --rule: #cfd2da;
+  --violet: #5b21b6;
+  --violet-soft: #ede9fe;
+  --warn: #b45309;
+  --warn-soft: #fef3e2;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-wash: var(--wash);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-rule: var(--rule);
+  --color-violet: var(--violet);
+  --color-violet-soft: var(--violet-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --font-sans: var(--font-titillium), "Helvetica Neue", Arial, sans-serif;
+  --font-mono: var(--font-space-mono), Menlo, monospace;
+}
+
+html { -webkit-font-smoothing: antialiased; }
+body { background: var(--paper); color: var(--ink); font-family: var(--font-titillium), "Helvetica Neue", Arial, sans-serif; }
+::selection { background: var(--violet-soft); }
+
+@layer components {
+  .label { font-weight: 700; font-size: 11.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  .btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 8px; font-weight: 700; font-size: 15px; padding: 8px 15px; white-space: nowrap; transition: background-color 120ms ease, border-color 120ms ease; }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-ink { background: var(--ink); color: #fff; }
+  .btn-ink:hover:not(:disabled) { background: #1f2937; }
+  .btn-line { background: var(--paper); color: var(--ink); border: 1.5px solid var(--rule); }
+  .btn-line:hover:not(:disabled) { border-color: var(--ink); }
+  .input { width: 100%; background: var(--paper); border: 1.5px solid var(--rule); border-radius: 8px; padding: 8px 12px; font-size: 15px; outline: none; transition: border-color 120ms ease; }
+  .input:focus { border-color: var(--violet); }
+}

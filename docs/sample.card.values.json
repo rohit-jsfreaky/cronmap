@@ -1,0 +1,593 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../templates/card.tsx",
+    "id": "cronmap.Card",
+    "version": "1.0.0",
+    "sha256": "60ef0bd2d2efce96208c38f1fa3b7d5b8e0bb0dcb4e5cd8a2cba29d97b7f46dd"
+  },
+  "formats": [
+    "card"
+  ],
+  "values": {
+    "repo": "github/docs",
+    "team": "Docs engineering",
+    "tz": "America/Los_Angeles",
+    "date": "2026-11-28",
+    "weekOf": "2026-11-30",
+    "workflows": 27,
+    "weekRuns": 88,
+    "monthRuns": 396,
+    "onTheHour": 0,
+    "idleDays": 0,
+    "idleRisk": false,
+    "busiest": {
+      "at": "Mon 08:20",
+      "count": 26
+    },
+    "grid": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        26,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        10,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        10,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        10,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        10,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "rows": [
+      {
+        "workflow": "Weekly page benchmark",
+        "file": "benchmark-pages.yml",
+        "cron": "20 16 * * 1",
+        "describe": "Mondays at 16:20 UTC",
+        "perMonth": 5,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Reject PRs targeting non-default branch (scheduled)",
+        "file": "close-prs-not-targeting-main.yml",
+        "cron": "20 16 * * 1-5",
+        "describe": "Weekdays at 16:20 UTC",
+        "perMonth": 22,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Content pipelines: Update content",
+        "file": "content-pipelines.yml",
+        "cron": "20 16 * * 1-5",
+        "describe": "Weekdays at 16:20 UTC",
+        "perMonth": 22,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Delete orphan translation files",
+        "file": "delete-orphan-translation-files.yml",
+        "cron": "20 16 * * 1",
+        "describe": "Mondays at 16:20 UTC",
+        "perMonth": 5,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Add docs-reviewers request to the docs-content review board",
+        "file": "docs-review-collect.yml",
+        "cron": "20 16 * * 1-5",
+        "describe": "Weekdays at 16:20 UTC",
+        "perMonth": 22,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Enterprise date updater",
+        "file": "enterprise-dates.yml",
+        "cron": "20 16 * * 1",
+        "describe": "Mondays at 16:20 UTC",
+        "perMonth": 5,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Open Enterprise release or deprecation issue",
+        "file": "enterprise-release-issue.yml",
+        "cron": "20 16 * * 1",
+        "describe": "Mondays at 16:20 UTC",
+        "perMonth": 5,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Index autocomplete search in Elasticsearch",
+        "file": "index-autocomplete-search.yml",
+        "cron": "20 16 * * 1-5",
+        "describe": "Weekdays at 16:20 UTC",
+        "perMonth": 22,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Index general search in Elasticsearch",
+        "file": "index-general-search.yml",
+        "cron": "20 16 * * 1-5",
+        "describe": "Weekdays at 16:20 UTC",
+        "perMonth": 22,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Link Check: External",
+        "file": "link-check-external.yml",
+        "cron": "20 16 * * 1",
+        "describe": "Mondays at 16:20 UTC",
+        "perMonth": 5,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Link Check: github/github",
+        "file": "link-check-github-github.yml",
+        "cron": "20 16 * * 1",
+        "describe": "Mondays at 16:20 UTC",
+        "perMonth": 5,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Link Check: Internal",
+        "file": "link-check-internal.yml",
+        "cron": "20 16 * * 1",
+        "describe": "Mondays at 16:20 UTC",
+        "perMonth": 5,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Lint entire content and data markdown files",
+        "file": "lint-entire-content-data-markdown.yml",
+        "cron": "20 16 * * 1",
+        "describe": "Mondays at 16:20 UTC",
+        "perMonth": 5,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Update Moda allowed IPs",
+        "file": "moda-allowed-ips.yml",
+        "cron": "20 16 * * 1",
+        "describe": "Mondays at 16:20 UTC",
+        "perMonth": 5,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Stale check for no response from author",
+        "file": "no-response.yaml",
+        "cron": "20 16 * * 1",
+        "describe": "Mondays at 16:20 UTC",
+        "perMonth": 5,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Daily non-employee comment and review digest",
+        "file": "notify-non-employee-comments.yml",
+        "cron": "20 16 * * *",
+        "describe": "Every day at 16:20 UTC",
+        "perMonth": 30,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Orphaned features check",
+        "file": "orphaned-features-check.yml",
+        "cron": "20 16 * * 1",
+        "describe": "Mondays at 16:20 UTC",
+        "perMonth": 5,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Orphaned files check",
+        "file": "orphaned-files-check.yml",
+        "cron": "20 16 * * 1",
+        "describe": "Mondays at 16:20 UTC",
+        "perMonth": 5,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Repo Sync",
+        "file": "repo-sync.yml",
+        "cron": "20 14-23/3 * * 1-5",
+        "describe": "Every 3 hours at :20 (UTC), weekdays",
+        "perMonth": 88,
+        "next": "Mon 06:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Stale check for stalled pull requests in the docs-internal r",
+        "file": "stale.yml",
+        "cron": "20 16 * * 1",
+        "describe": "Mondays at 16:20 UTC",
+        "perMonth": 5,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Sync Audit Log data",
+        "file": "sync-audit-logs.yml",
+        "cron": "20 16 * * 1-5",
+        "describe": "Weekdays at 16:20 UTC",
+        "perMonth": 22,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Sync GraphQL schema",
+        "file": "sync-graphql.yml",
+        "cron": "20 16 * * 1-5",
+        "describe": "Weekdays at 16:20 UTC",
+        "perMonth": 22,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Sync llms.txt",
+        "file": "sync-llms-txt.yml",
+        "cron": "20 16 * * 1",
+        "describe": "Mondays at 16:20 UTC",
+        "perMonth": 5,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Sync OpenAPI schema",
+        "file": "sync-openapi.yml",
+        "cron": "20 16 * * 1-5",
+        "describe": "Weekdays at 16:20 UTC",
+        "perMonth": 22,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Sync Secret Scanning data",
+        "file": "sync-secret-scanning.yml",
+        "cron": "20 16 * * 1-5",
+        "describe": "Weekdays at 16:20 UTC",
+        "perMonth": 22,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Stale check for no activity",
+        "file": "triage-stale-check.yml",
+        "cron": "20 16 * * 1",
+        "describe": "Mondays at 16:20 UTC",
+        "perMonth": 5,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      },
+      {
+        "workflow": "Validate github/github docs URLs",
+        "file": "validate-github-github-docs-urls.yml",
+        "cron": "20 16 * * 1",
+        "describe": "Mondays at 16:20 UTC",
+        "perMonth": 5,
+        "next": "Mon 08:20",
+        "flags": [
+          {
+            "level": "info",
+            "text": "Runs in UTC: the local time moves by an hour when the clocks change."
+          }
+        ]
+      }
+    ]
+  }
+}
